@@ -1,4 +1,3 @@
-Welcome to the demo_proyecto wiki!
 # Indice
 1. Introducción
    1. Descripción de la empresa
