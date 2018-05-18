@@ -4,5 +4,5 @@ Welcome to the demo_proyecto wiki!
    1. Descripción de la empresa
    2. Misión
    3. Visión
-2. Descripción de la probématica
+2. Descripción de la problématica
    1. planteación del problema
